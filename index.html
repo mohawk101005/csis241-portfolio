@@ -1,51 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="extension.css">
-    <title>Lab 8 Extension</title>
+    <title>Jamie Barth - CSIS 241 Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
 </head>
-
 <body>
-
 <header>
-    <h1>Cult of the Lamb Stats</h1>
+    <h1>CSIS 241 Portfolio</h1>
+    <p>Labs and projects completed during the semester.</p>
 </header>
 
-<main>
+<nav class="filters" aria-label="Portfolio filters">
+    <button type="button" data-filter="all">All</button>
+    <button type="button" data-filter="labs">Labs</button>
+    <button type="button" data-filter="projects">Projects</button>
+    <button type="button" data-filter="favorites">Favorites</button>
+</nav>
 
-    <p>
-        In this extension, we will explore in more depth about the four major stats you need to manage in Cult of the Lamb: Faith, Hunger, Hygiene, and the Woolhaven-exclusive stat, Warmth. Each stat plays a crucial role in the well-being of your cult members and the success of your cult.
-    </p>
-    <nav>
-        <ul>
-            <li><a href="#Labs">Labs</a></li>
-        </ul>
-    </nav>
+<h2>Labs</h2>
+<div class="cards-container" id="labs-container">
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>First Webpage</h2>
+        <a href="First site.html">View Lab</a>
+    </article>
 
-    <div class="stats-container">
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 1</h2>
+        <a href="lab1.html">View Lab</a>
+    </article>
 
-        <section class="stat-card" id="labs">
-            <h2>theese are the labs i made this year</h2>
-            <p>
-                <a href="First site.html">my first site i made in this class</a> <br>
-                <a href="lab1.html">Lab 1</a> <br>
-                <a href="lab2.html">Lab 2</a> <br>
-                <a href="lab3.html">Lab 3</a> <br>
-                <a href="lab4.html">Lab 4</a> <br>
-                <a href="lab5.html">Lab 5</a> <br>
-                <a href="lab6.html">Lab 6</a> <br>
-                <a href="lab7.html">Lab 7</a> <br>
-                <a href="lab8/lab8.html">Lab 8</a> <br>
-                <a href="lab9.html">Lab 9</a> <br>
-                <a href="lab 10/index.html">Lab 10</a> <br>
-                <a href="lab11/index.html">Lab 11</a> <br>
-            </p>
-        </section>
-        <section class="stat-card" id="Projects">
-            <h2>theese are the projects i made this year</h2>
-            <p>
-                <a href="project1/moddinginfo.css">Project 1</a> <br>
-                <a href="project2/index.html">Project 2</a> <br>
-            </p>
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 2</h2>
+        <a href="lab2.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 3</h2>
+        <a href="lab3.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 4</h2>
+        <a href="lab4.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 5</h2>
+        <a href="lab5.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 6</h2>
+        <a href="lab6.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 7</h2>
+        <a href="lab7.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 8</h2>
+        <a href="lab8/lab8.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="true">
+        <h2>Lab 9</h2>
+        <a href="lab9.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs" data-favorite="false">
+        <h2>Lab 10</h2>
+        <a href="lab 10/index.html">View Lab</a>
+    </article>
+
+    <article class="stat-card" data-type="labs">
+        <h2>Lab 11</h2>
+        <a href="lab11/index.html">View Lab</a>
+    </article>
+</div>
+
+<h2>Projects</h2>
+<div class="cards-container" id="projects-container">
+    <article class="stat-card" data-type="projects" data-favorite="false">
+        <h2>Project 1</h2>
+        <a href="project1/moddinginfo.html">View Project</a>
+    </article>
+
+    <article class="stat-card" data-type="projects" data-favorite="true">
+        <h2>Project 2</h2>
+        <a href="project 2/index.html">View Project</a>
+    </article>
+</div>
+</body>
+</html>

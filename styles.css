@@ -1,0 +1,80 @@
+body {
+    background-color: #2d00f7;
+    font-family: "Lapture Display", serif;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 5px;
+    border: 6px double #333;
+    border-radius: 15px;
+}
+
+/* styleing for main content*/
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+}
+h1 {
+    margin: 0;
+}
+
+/* Listings Grid Container for screen sizes 767px and below */
+.cards-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    border-radius: 10px;
+    border: 3px solid black;
+}
+
+/* Individual Property Card */
+.stat-card {
+    background-color: #333333;
+    color: white;
+    border-radius: 10px;
+    border: 3px solid black;
+    overflow: hidden;
+    padding: 15px;
+    margin: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.5);
+}
+
+.stat-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+[data-favorite="true"] {
+    background-color: rgb(255, 166, 0);
+    box-shadow: 0 8px 16px rgb(255, 166, 0);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+[hidden] {
+    display: none !important;
+}
+
+/* Tablet (2 Columns per row for 768px-1199px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .cards-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Desktop (3 items per row for 1200px+) */
+@media (min-width: 1200px) {
+    .cards-container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
