@@ -1,0 +1,31 @@
+COPPERLINE / LAB 10 DEBUG REPORT
+
+BUG 1 — CRASH
+Expected behavior:The script should run and display RUNNING as the line status. alongside output information
+What actually happened (Console): "Uncaught TypeError: Assignment to constant variable."
+Cause: lineStatus was declared with const and then reassigned.
+Smallest fix: Change const lineStatus to let lineStatus.
+Retest result: The script ran sucsefully and repoted proper information
+
+BUG 2 — WRONG RESULT
+Expected behavior: 48 out of 60 per minute should calculate to 80% efficiency.
+What actually happened (Console): The script calculated 125% efficiency.
+Cause: The formula divided targetPerMinute by actualPerMinute instead of actualPerMinute by targetPerMinute.
+Smallest fix: Change Math.round(targetPerMinute / actualPerMinute * 100)
+to Math.round(actualPerMinute / targetPerMinute * 100)
+Retest result: Efficiency displayed 80%.
+
+PROFICIENT — MANUAL ACCESSIBILITY CHECKS
+Check + how you tested                  Result (pass / issue, with evidence)
+1. Keyboard reachability of the three mode buttons: Keyboard reachability of the three mode buttons:
+Pass. Pressed Tab repeatedly and focus reached the ECO, STANDARD, and OVERCLOCK buttons.
+2. Visible keyboard focus: Visible keyboard focus:
+Pass. Pressing Tab displayed a visible focus indicator on each button.
+3. Machine diagram alternative text:Issue.The machine-diagram.svg image has no alt attribute in its component, alt text should be added.
+4. Heading order: Pass. Heading structure follows a logical order with one H1 (Production Control) and H2 headings for page sections.
+
+ADVANCED — CONTROL BUTTON TESTS
+Eco click: expected / actual: ECO MODE and 45 MW displayed./ ECO MODE and 45 MW displayed.
+Standard click: expected / actual:  STANDARD MODE and 72 MW displayed./  STANDARD MODE and 72 MW displayed.
+Overclock click: expected / actual: OVERCLOCK MODE and 112 MW displayed./OVERCLOCK MODE and 112 MW displayed.
+Switch modes without refreshing: expected / actual: Mode and power draw update when different buttons are clicked./ Mode and power draw update when different buttons are clicked.
