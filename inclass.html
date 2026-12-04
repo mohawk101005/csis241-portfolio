@@ -1,0 +1,8 @@
+<!--3. Clickable campus picture: find an MSUM-related image, prepare two image versions, and use <picture> inside a link to the MSUM campus map. Show the image changing at 375px and 1200px; both should be clickable-->
+    <a href="https://www.msum.edu/campusmap">
+        <picture>
+            <source media="(min-width: 1200px)" srcset="msum-campus-large.jpg">
+            <source media="(min-width: 375px)" srcset="msum-campus-medium.jpg">
+            <img src="msum-campus-small.jpg" alt="MSUM Campus">
+        </picture>
+    </a>

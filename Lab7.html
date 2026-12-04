@@ -1,0 +1,104 @@
+<!--
+Build a new HTML page: standalone, or linked as a second page in an existing site. Keep it small. Your page must include:
+the viewport meta tag and a linked external CSS stylesheet
+three related items, each with a heading and sentence
+tests at the viewport widths below
+
+checklist:
+
+[*] Inside <head>, add <meta name="viewport" content="width=device-width, initial-scale=1.0">.
+
+[ ]Set a percentage width and pixel max-width on the three-item container. Show the CSS rules.
+
+[ ]At 375px and 1200px, show the container fits without horizontal overflow. Explain both sizing rules
+
+[ ]Use CSS Grid and one media query: three columns at 1200px, one column at 375px.
+
+[ ]Test 375px, 768px, and 1200px. Check for overflow and explain why you chose the breakpoint.
+
+[ ]Add a second media query: three Grid columns at 1200px, two at 768px, and one at 375px.
+
+[ ]Resize through both breakpoints. Explain which rule applies and why each change helps the cards fit.
+
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7</title>
+    <link rel="stylesheet" href="lab7.css">
+</head>
+<body>
+
+<header>
+    <h1>Information about Cult of the Lamb</h1>
+</header>
+
+<img src="images\cotl.avif" alt="" style="display: block; width: 50%; height: auto; margin: 0 auto;">
+
+<nav>
+    <ul>
+        <li><a href="#cult_management">Cult Management</a></li>
+        <li><a href="#crusades">Crusades</a></li>
+        <li><a href="#stats">Stats</a></li>
+    </ul>
+</nav>
+
+<main>
+    <p>cult of the lamb is a 2D townbuilder rougelike hybrid game developed by massive monster. the game follows the last of the lambs in a place called the lands of the old faith getting vengence for the genocide of his species by started his own cult and using there faith to gain power to defeat the bishops of the old faith.</p>
+    <p> gamplay in cult of the lamb is split between two styles: cult mangment and crusades. during the cult mangment phase, players manage their cult and maintain the health of their followers. this section plays liek a town builder making new buoldings to mantain your followers health and happness. by maintain your cult there faith graints you new powers you can use in the crusade phase. thsi phase plays liek a rougle simmler to binding of issac where you go thru floors of combat and sometimes bosses in witch your main goal is story progression and collection of rescorces for your cult.</p>
+</main>
+
+<div class="grid-container">
+
+<section id="cult_management" class="gameplay">
+    <h2>Cult Management</h2>
+    <p>besides basic story cult mangment is the basic gameplay element driving your playthrough. cult mebers have 3 stats: health, hunger, and faith. faith is the main stat. you need to worry about as various actions you do can raise or decrease it. the other two stats have there own donwsides if they get to low with the main one being there faith will also fall. but alnogside that if health gets to low they wiill get sick and if hunger gets to low they will starve to death. becuse of this the game is allways pushing you to smartly sue rescources and go on crusades for more resources.</p>
+</section>
+
+<section id="crusades"class="gameplay">
+    <h2>Crusades</h2>
+    <p>Crusades are the combat-focused phases of the game where players navigate through procedurally generated levels, facing off against various enemies and bosses. The objective is to progress through the story while collecting resources to strengthen the cult.</p>
+</section>
+
+<section id="stats"class="gameplay">
+    <h2 class="importent">Stats</h2>
+    <p>The game features three core stats that influence gameplay:</p>
+    <table >
+        <tr>
+        <th>Stat</th>
+        <th>Description</th>
+        <th>Consequence if it falls to low</th>
+    </tr>
+    <tr>
+        <td>Health</td>
+        <td>Represents the physical well-being of cult members.</td>
+        <td>If it falls to low, cult members will get sick. and must rest for a couple days or else will die.</td>
+    </tr>
+    <tr>
+        <td>Hunger</td>
+        <td>Represents the nutritional needs of cult members.</td>
+        <td>If it falls to low, cult members will starve to death.</td>
+    </tr>
+    <tr>
+        <td> Faith</td>
+        <td>Represents the spiritual connection of cult members to their beliefs.</td>
+        <td>If it falls to low, cult members will lose their faith and start eventully leave the cult.</td>
+    </tr>
+</table>
+</section>
+</div>
+
+<form class="feedback-form">
+    <label for="feedback">Did this site help you? learn about cult of the lamb</label><br>
+    <input type="radio" id="yes" name="helpful" value="Yes">
+    <label for="yes">Yes</label><br>
+    <input type="radio" id="no" name="helpful" value="No">
+    <label for="no">No</label><br>
+    <input type="submit" value="Submit">
+</form>
+<footer>
+    <p class="importent">&copy; site made by jamie.</p>
+</footer>
+</body>

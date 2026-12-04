@@ -1,0 +1,146 @@
+/* UX TODO | Accessibility | Sev 2 | Links have hover feedback but no visible keyboard focus indicator for users navigating via keyboard. Add a focus style to links for better accessibility.  | Done */
+
+/* UX TODO | Consistency & Standards | Sev 2 | Navigation links and external website links use the same visual styling even though they perform different actions. Use distinct colors or styles so users can more easily distinguish internal navigation from external resources.| Done */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* General page styling */
+body {
+    background-color: MediumSeaGreen;
+    font-family: 'Press Start 2P', monospace;
+    line-height: 1.6;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 5px solid black;
+    color: DarkSlateGray;
+}
+
+/* Headings */
+h1 {
+    color: MidnightBlue;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 4px solid MidnightBlue;
+}
+
+h2 {
+    color: MidnightBlue;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #003366;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Links */
+a {
+    color: DarkSlateGray;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a {
+    color: MidnightBlue;
+}
+
+a[href^="http://"],
+a[href^="https://"] {
+    color: #5c1a1b;
+}
+
+a:hover {
+    color: Gold;
+    text-decoration: underline;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+    background-color: WhiteSmoke;
+    border: 3px solid MidnightBlue;
+    margin-bottom: 20px;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 5px 10px;
+}
+
+/* Repeated content classes */
+.opening {
+    background-color: lightblue;
+    padding: 20px;
+    border: 3px solid MidnightBlue;
+    margin-bottom: 20px;
+}
+
+.explnation {
+    background-color: lightseagreen;
+    padding: 15px;
+    border: 2px solid MidnightBlue;
+    margin-bottom: 25px;
+    display: grid;
+    gap: 25px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: MidnightBlue;
+    color: white;
+    padding: 10px;
+    border: 1px solid MidnightBlue;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid MidnightBlue;
+}
+
+/* Image styling */
+img {
+    display: block;
+    margin: 10px auto;
+    border: 4px solid MidnightBlue;
+    background-color: WhiteSmoke;
+}
+h2.explanation_step {
+    font-size: 2em ;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background-color: WhiteSmoke;
+    border: 3px solid MidnightBlue;
+}
+
+a:focus-visible {
+    outline: 3px solid Gold;
+    outline-offset: 2px;
+}
+
+em {
+    font-style: italic;
+    color: DarkSlateGray;
+    font-size: 50%;
+    line-height: 25%;
+}

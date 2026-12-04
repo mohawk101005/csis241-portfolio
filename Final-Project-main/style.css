@@ -1,0 +1,142 @@
+body {
+    background-color: rgb(190, 75, 75);
+    font-family: "Lapture Display", serif;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 5px;
+    border: 6px double #333;
+    border-radius: 15px;
+}
+
+/* styleing for main content*/
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* Navigation Styles */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 5px 0;
+}
+
+nav a {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid white;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+nav a:focus {
+    outline: 3px solid rgb(255, 255, 255);
+}
+
+/* Listings Grid Container for screen sizes 767px and below */
+.listings-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Individual Property Card */
+.listing {
+    background-color: #333333;
+    color: white;
+    border-radius: 10px;
+    border: 3px solid black;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.listing:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.5);
+}
+
+/* Full-Card Clickable Link */
+.listing-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+.listing-link:focus {
+    outline: 3px solid rgb(255, 255, 255);
+    outline-offset: -3px;
+}
+
+/* Uniform Card Image */
+.listing-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid black;
+}
+
+/* Card Text Area */
+.listing-content {
+    padding: 20px;
+}
+
+.listing-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.3rem;
+}
+
+.listing-content .price {
+    margin: 0 0 10px 0;
+    font-weight: bold;
+    color: #b6bdff;
+}
+
+.listing-content p {
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Tablet (2 Columns per row for 768px-1199px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .listings-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Desktop (3 items per row for 1200px+) */
+@media (min-width: 1200px) {
+    .listings-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

@@ -1,0 +1,40 @@
+/* must be connected to lab 4.html
+use 3 element selector rules
+must use, text color, background color, font family, and line height properties
+must use a class selector on 2 elements and an id selector on 1 element
+Explain why the class and ID selectors fit those targets
+Create 1 conflict where 2 rules set the same property; explain why the intended value wins
+Use/Show 1 inherited color or font-family and explain where it came from
+Use 1 compound selector (such as p.note or .card.featured) and explain exactly what it targets
+*/
+
+body {
+    background-color: crimson;
+    font-family: 'Lapture Display',serif;
+    line-height: 1.6;
+    
+}
+h1 {
+    color: white;
+}
+
+p {
+    color:blue;
+}
+table {
+    color: cyan;
+}
+h2.importent {
+    color: white;
+}
+#cult_management {
+    background-color: white;
+    line-height: 1.8;
+}
+.gameplay {
+    background-color: midnightblue;
+}
+.importent {
+    font-family: "courier new",monospace;
+    color: red;
+}

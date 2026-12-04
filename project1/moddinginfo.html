@@ -1,0 +1,254 @@
+<!--
+UX TARGET | Recognition Rather Than Recall | Sev 2
+
+Evidence:
+Important terms such as mods, modpacks, instances, mod loaders,
+Forge, and Fabric are defined inside large paragraphs.
+Users may need to reread earlier sections to remember what
+those terms mean.
+
+Plan:
+Add a "Modding Terminology" section near the beginning of the page
+containing key terms and short definitions.
+
+Why:
+Users can quickly reference definitions without searching through
+earlier paragraphs, reducing memory load.
+
+Test/Check:
+Can a user find the meaning of a modpack, mod loader, and
+instance within 10 seconds without rereading earlier sections?
+
+Baseline:
+Definitions are scattered throughout the page and require
+searching through paragraphs.
+
+After:
+Definitions are available in a single terminology section and can
+be located immediately. | Done
+-->
+
+<!-- UX TODO | Match between System & Real World | Sev 1 | Terms such as NeoForge, Fabric, Quilt, and API are introduced before new users may understand them. Use more beginner-friendly explanations. | Done-->
+
+<!-- UX TODO | Aesthetic & Minimalist Design | Sev 1 | Several sections contain large blocks of text that are difficult to scan quickly. Break content into shorter paragraphs or add subheadings. | Done -->
+
+<!-- UX STRENGTH | Accessibility | Images include descriptive alt text that can be read by screen readers. -->
+
+<!-- UX STRENGTH | Recognition Rather Than Recall | Navigation links clearly describe their destinations, allowing users to predict where each link will go before clicking. -->
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>project 1</title>
+    <link rel="stylesheet" href="moddinginfo.css">
+</head>
+
+<body>
+
+    <!-- Project checklist and planning notes for this assignment -->
+    <!-- This page was created to meet the HTML requirements for Project 1. -->
+    <!-- It includes headings, paragraphs, lists, links, images, a table, and a CSS connection. -->
+
+    <!-- This section contains the document title and page intro. -->
+    <div class="opening">
+        <header>
+            <h1>information about modding minecraft</h1>
+        </header>
+    </div>
+
+    <!-- Main introduction area with navigation links to each section of the page. -->
+    <main class="opening">
+        <h2>introduction to modding</h2>
+        <p>modding is the act of installing modifications to a peice of software such as a video game.</p>
+        <p>ever since its days of early devlopment minecraft has been one the most popular games for modding and even encorged by the games own devlopers witch makes it a great platform for first time modders.</p>
+        <p>This page will provide an overview of modding concepts and practices and act as a light guide for beginners.</p>
+
+        <p> if your ready to learn about modding keep reading or use the navgation links below to jump to the section you are interested in.</p>
+        <nav>
+            <ul>
+                <li><a href="#modding-terminology">modding terminology</a></li>
+                <li><a href="#java-vs-bedrock">java vs bedrock</a></li>
+                <li><a href="#installing-a-3rd party-launcher">installing a 3rd party launcher</a></li>
+                <li><a href="#choosing-a-mod-loader">choosing a mod loader</a></li>
+                <li><a href="#types-of-mods-and-installation">types of mods and installation</a></li>
+                <li><a href="#technical-aspects-of-modding">technical aspects of modding</a></li>
+            </ul>
+        </nav>
+
+    </main>
+
+    <section class="explnation" id="modding-terminology">
+        <h2>modding terminology</h2>
+        <dl>
+            <div>
+                <dt>Mod</dt>
+                <dd>Short for modification, a file that adds to or changes a program via overriding or injecting assets like code or images.</dd>
+            </div>
+            <div>
+                <dt>Modpack</dt>
+                <dd>A collection of mods configured to work together.</dd>
+            </div>
+            <div>
+                <dt>Instance</dt>
+                <dd>A single installed copy of Minecraft with its own game version, settings, and installed mods.</dd>
+            </div>
+            <div>
+                <dt>Mod loader</dt>
+                <dd>Software that provides the framework Minecraft uses to run mods.</dd>
+            </div>
+            <div>
+                <dt>Forge</dt>
+                <dd>A long-established Minecraft mod loader with a large library of mods.</dd>
+            </div>
+            <div>
+                <dt>Fabric</dt>
+                <dd>A lightweight Minecraft mod loader designed to support updates quickly.</dd>
+            </div>
+            <div>
+                <dt>NeoForge</dt>
+                <dd>A mod loader developed from Forge, with continued development and updates.</dd>
+            </div>
+            <div>
+                <dt>Quilt</dt>
+                <dd>A community-developed mod loader and toolchain based on Fabric.</dd>
+            </div>
+            <div>
+                <dt>API</dt>
+                <dd>An application programming interface: a set of rules and tools that lets software work together.</dd>
+            </div>
+            <div>
+                <dt>3rd party</dt>
+                <dd> a person or team not associated with Mojang or Microsoft</dd>
+            </div>
+        </dl>
+    </section>
+
+    <!-- Comparison of Java and Bedrock editions, which affects whether players can mod. -->
+    <section class="explnation" id="java-vs-bedrock">
+        <h2>java vs bedrock</h2>
+        <p>for modern versions there are two main versions of minecraft, java and bedrock. java is the original version of the game and gets its name from the fact it is programed in java, it is only available on PC Based platforms like Windows, Linux and macOS.</p>
+        <p>Bedrock is a much newer version of mincraft built on the phone version and is codded in c++, it is available on pc,phones, and all curent generation game consoles replacing leagcy console editions.</p>
+        <p>This is important because Java supports modding directly, while Bedrock generally relies on add-ons and the official Minecraft Marketplace unless players use significant workarounds.</p>
+        <p>luckly nowdays if you bought mincraft on pc you get both java and the windows edtion of bedrock</p>
+    </section>
+
+    <!-- This section explains why a third-party launcher is needed to use mods. -->
+    <section class="explnation" id="installing-a-3rd party-launcher">
+        <h2 class="explanation_step">installing a 3rd party launcher</h2>
+        <p>to install mods on java edtion the first thing you will need is a 3rd party launcher as the offcail launcher dose not suport the isntlation of mod loaders witch most modern mods run on.</p>
+        <p><strong>please note that 3rd party launchers are not afflieted with mojang or microsoft and should be used at your own risk. they are also not piracy tools and will need to authcate you have a legitimate copy of the game tied to a microsfot acount.</strong></p>
+        <h3>popular 3rd party launchers include but are not limited to:</h3>
+        <ul>
+            <li><a href="https://multimc.org/" target="_blank" rel="noopener noreferrer">MultiMC</a></li>
+            <li><a href="https://www.curseforge.com/download/app" target="_blank" rel="noopener noreferrer">CurseForge</a></li>
+            <li><a href="https://atlauncher.com/" target="_blank" rel="noopener noreferrer">ATLauncher</a></li>
+            <li><a href="https://prismlauncher.org/" target="_blank" rel="noopener noreferrer">Prism Launcher</a></li>
+            
+        </ul>
+        <p><em>Please note that clicking the links above will open their respective websites in a new tab. 
+        As with any software downloaded from the internet, you should follow common web safety practices. 
+        The links provided were included based on the current understanding that they are safe and widely used by the Minecraft modding community as of this sites last update.
+        </em></p>
+        <p>for the puroses of our demstration i will be using the prisim launcher as it is the one i use and has a veity of featires i like like driect mod dowloading from both curseforge and modrinth.</p>
+        <p>multi mc is more for laucnhing multpl instances of minecraft at once, curseforge dosent have good modrith suport, and AT launcher was actully what i use to use before switching to the prism launcher and has nice features like comunty modpacks.</p>
+    </section>
+
+    <!-- Mod loader section with a comparison table for the main Minecraft mod loaders. -->
+    <section class="explnation" id="choosing-a-mod-loader">
+        <h2 class="explanation_step">choosing a mod loader</h2>
+        <p>once you have installed a 3rd party modlader you will need to make what is known a "instance" of minecraft. all this refers to is choosing a version of the game you want to play and what modlader you want to use it with.</p>
+        <h3> what is a mod loader?</h3>
+        <p> a mod loader is the backbone a mincraft mod runs on, providing the necessary framework for mod functionality. there are curently four major mod loaders for Minecraft:</p>
+
+        <!-- Table comparing the most common mod loaders for Minecraft. -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Mod Loader</th>
+                    <th>overview</th>
+                    <th>Features</th>
+                    <th>negtives</th>
+                    <th>Additional Information</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Forge</td>
+                    <td>a oldermodlader that was widely used from 1.1 to 1.12.2</td>
+                    <td>Large libary and older version suport, extensive documentation</td>
+                    <td>was nutorious for slow updates to new mc versions and said updates often made massive rewatres to there code witch made mods need to be be rewrten for the new code</td>
+                    <td>mostly deprecated and replced by neoforge</td>
+                </tr>
+                <tr>
+                    <td>Fabric</td>
+                    <td>a relatively newer modloader intended for lightweight performance</td>
+                    <td>Lightweight, modern API</td>
+                    <td>dosent have as many big content expansion based mods and mostly is qol and performance focused</td>
+                </tr>
+                <tr>
+                    <td>Quilt</td>
+                    <td>was made as a fork of fabric but never gained significant adoption</td>
+                    <td>Highly modular, easy to use</td>
+                    <td>limited community support, and limted mods, but has direct compbtly with some fabric mods</td>
+                    <td>mostly abdondend nowdays as it never gained signgent footing</td>
+                </tr>
+                <tr>
+                    <td>NeoForge</td>
+                    <td>an updated fork of Forge with new featurs and more stable updates</td>
+                    <td>most formerly forge mods have switched to neoforge, and offers alot the lightweight benfits of fabric</td>
+                    <td>depnding on your situation fabric might be a better choice if you truly do only care about lightweight performance</td>
+                    <td> i would personally recomnd this for a first time modder</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><em>Alongside these main mod loaders, there are several other, less commonly used options available, each with its own unique features and communities. One example is Risugami's ModLoader, an older mod loader used in earlier versions of Minecraft before Forge.</em></p>
+        <p><em>It mostly acted as a middleman, as many mods at the time relied on direct JAR injection, with Risugami's ModLoader handling the injection for the user.</em></p>
+
+    </section>
+
+    <!-- This section lists common mod categories and basic installation steps. -->
+    <section class="explnation" id="types-of-mods-and-installation">
+        <h2 class="explanation_step">types of mods and installation</h2>
+        <p>there are many different types of mods that can be installed, but they can be broken down into a few main categories:</p>
+        <ul>
+            <li>content expansion mods: these mods add new content to the game, such as new blocks, items, mobs, and dimensions. examples include biomes o plenty, twilight forest, and the aether.</li>
+            <li>quality of life mods: these mods improve the gameplay experience by adding new features or improving existing ones. examples include journey map, jei, and optifine.</li>
+            <li>performance mods: these mods improve the performance of the game by optimizing code or reducing resource usage. examples include sodium, lithium, and phosphor.</li>
+            <li>utility mods: these mods provide additional tools or features for players to use. examples include world edit, jei, and journey map.</li>
+            <li>feature mods: these mods introduce new gameplay features or mechanics. examples include cobblemon, create,and oritech</li>
+            <li>library mods: these mods do nothing on their own but provide code that other mods can use</li>
+        </ul>
+        <h3>mod installation</h3>
+        <p>the installation of mods can vary depnding on your launcher. most dedcated launchers thankfully however ussaly have some form of api allowing them to download mods directly from mod hosting sites like curseforge or modrinth.</p>
+        <p>if your launcher does not have this feature (or only has acsess to one site or the other), you will need to manually download the mod and place it in the mods folder of your minecraft instance.</p>
+
+    </section>
+
+    <!-- Final technical section covering compatibility, memory, and general modding concerns. -->
+    <section class="explnation" id="technical-aspects-of-modding">
+        <h2 class="explanation_step">technical aspects of modding</h2>
+        <p>modding can be a complex topic, and there are many technical aspects to consider when creating or installing mods. some of the key technical aspects of modding include:</p>
+        <ul>
+            <li>mod compatibility: not all mods are compatible with each other, and some may require specific versions of Minecraft or other mods to function properly.</li>
+            <li>mod dependencies: some mods may require other mods or libraries to be installed in order to work properly.</li>
+            <li>mod conflicts: some mods may conflict with each other, causing crashes or other issues.</li>
+            <li>mod updates: mods may receive updates that fix bugs or add new features, and it is important to keep your mods up to date.</li>
+            <li>
+                <p>resource allocation: by default, Minecraft only uses a portion of your system's ram at 2gb by defult. most 3rd party launchers up this defult to 4gb of ram, which works for smaller packs but can heavily impact performance in large modpacks.</p>
+                <p>you can edit this under settings in your instance. however, i would not recomend going over 8gb(8,192mb) as mincraft was not made for that much and can cause hicups. additnoly, you should never set it to more then half your system's ram.</p>
+            </li>
+        </ul>
+
+        <!-- Local image example showing memory allocation settings for a Minecraft instance. -->
+        <img src="images\memory.png" alt="a example image of me adjusting the memory settings of a mincraft intance to 4gb" style="width:100%; height: auto;">
+    </section>
+
+    <!-- Page footer -->
+    <footer>
+        <p>&copy; site made by jamie.</p>
+    </footer>
+</body>
+</html>

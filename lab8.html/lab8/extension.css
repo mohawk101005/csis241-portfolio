@@ -1,0 +1,106 @@
+body {
+    background-color: crimson;
+    font-family: "Lapture Display", serif;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 5px;
+    border: 6px double #333; 
+    border-radius: 15px;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+nav a:focus {
+    outline: 3px solid yellow;
+}
+
+/* Card Container */
+
+.stats-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Standard Cards */
+
+.stat-card {
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid black;
+}
+
+/* Woolhaven DLC Card */
+
+.dlc-card {
+    background-color: #248cd1;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid black;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+    .stats-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Desktop */
+
+@media (min-width: 1200px) {
+    .stats-container {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
