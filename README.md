@@ -22,10 +22,10 @@
 ## Working Examples
 
 ### Example 1
-Lab 5 - CSS layout practice
+[Project 1](project1/moddinginfo.html) - Minecraft modding guide demonstrating CSS layout techniques.
 
 ### Example 2
-Lab 11 - GitHub workflow
+[Lab 9](lab9.html) - Multipage website using shared CSS and fallback styling.
 
 ### Example 3
-Project 2
+[First Webpage](First%20site.html) - The first page created in class while learning the basics of web design.
