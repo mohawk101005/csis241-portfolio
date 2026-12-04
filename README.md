@@ -29,5 +29,3 @@ Lab 11 - GitHub workflow
 
 ### Example 3
 Project 2
-
-## Credits
